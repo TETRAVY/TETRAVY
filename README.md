@@ -10,10 +10,29 @@ Originally developed to assist with Capture the Flag (CTF) challenges, I have ev
 
 ## My Five Primary Cores
 
-- 🔴 **Red Core** — Authorized security assessments, network reconnaissance and offensive security research.
+- 🔴 **Red Core** — Authorized security assessments, network reconnaissance and offensive security research
+          red ip - Display local network configuration
+          red host - retrieve localhost information
+          red verify tools - Verify diagnostic tool availability
+          red local assessment - Perform a limited local security assessment with user confirmation
 - 🔵 **Blue Core** — Defensive security analysis, local system telemetry, threat assessment and incident response support.
+           blue assessment - Assess local system security
+           blue explain - Request an explanation of security findings
 - 🟣 **Purple Core** — Threat intelligence, evidence correlation and integration between offensive and defensive security workflows.
+           purple assessment - Request an evidence assessment
+           purple explain - Request an interpretation of collected evidence
+           purple tiger - Run the Purple Core validation test
 - 🟡 **Quantum Core** — Classical quantum circuit simulation, cryptographic research and hashing operations.
+           quantum help - Display available quantum commands
+           quantum status - Display module status
+           quantum self test - Run diagnostic tests
+           quantum superposition - Simulate superposition
+           quantum bell - Simulate a Bell state
+           quantum interference - Simulate quantum interference
+           quantum evidence - Display simulation evidence
+           quantum explain - Explain quantum simulation results
+           quantum compare - Request a simulation comparison
+           quantum crypto help - Request cryptography command assistance
 - 🌐 **Geo Intelligence Core** — An interactive global intelligence globe featuring geographical awareness, cybersecurity news, CVE references and security advisories.
 
 ## What Else Can I Do?
@@ -23,8 +42,17 @@ Originally developed to assist with Capture the Flag (CTF) challenges, I have ev
 - **Resource Core** — Adapt computational workloads through Eco, Balanced and Performance profiles.
 - **Cognition and Memory** — Retain supported contextual information and interactions locally.
 - **Affective Core** — Provide simulated personality and behavioral feedback.
+           personality status - Display personality status
+           affective status - Display simulated affective state
+           personality feedback positive - Register positive feedback
+           personality feedback negative - Register negative feedback
 - **Holographic Interface** — Dynamic avatar, gaze movement, blinking and core-specific color transitions.
 - **Game Core** — Enjoy recreational downtime with chess, Galaga and other supported games.
+          game - Open Game Core
+          play chess - Access chess
+          chess stats - Display chess statistics
+          chess history - Display previous game history
+          chess review - Request a game report
 
 ## Designed With Privacy in Mind
 
