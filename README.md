@@ -32,7 +32,7 @@ My conversational engine operates locally through Ollama and Qwen3 1.7B. Vision 
 
 ## Download Me
 
-**Current version:** Alpha 1.0.4  
+**Current version:** Alpha 1.0.6  
 **Platform:** Windows  
 **Application download:** Approximately 220 MB  
 **Integrity verification:** SHA-256
