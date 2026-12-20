@@ -1,0 +1,2766 @@
+{
+  "schema_version": 1,
+  "scope": "Fixed synthetic fixture suite; no live security actions",
+  "generated_utc": "2026-12-20T04:20:22.009812+00:00",
+  "repetitions": 25,
+  "passed": 175,
+  "total": 175,
+  "fixture_events_processed": 450,
+  "wall_ms": 4.838,
+  "process_cpu_ms": 4.838,
+  "process_rss_before_mib": 13.418,
+  "process_rss_peak_sampled_mib": 13.621,
+  "results": [
+    {
+      "iteration": 1,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0657
+    },
+    {
+      "iteration": 1,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0572
+    },
+    {
+      "iteration": 1,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0326
+    },
+    {
+      "iteration": 1,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0054
+    },
+    {
+      "iteration": 1,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0027
+    },
+    {
+      "iteration": 1,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0044
+    },
+    {
+      "iteration": 1,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.005
+    },
+    {
+      "iteration": 2,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0073
+    },
+    {
+      "iteration": 2,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0224
+    },
+    {
+      "iteration": 2,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0256
+    },
+    {
+      "iteration": 2,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0033
+    },
+    {
+      "iteration": 2,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0021
+    },
+    {
+      "iteration": 2,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0029
+    },
+    {
+      "iteration": 2,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0031
+    },
+    {
+      "iteration": 3,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0039
+    },
+    {
+      "iteration": 3,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0179
+    },
+    {
+      "iteration": 3,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0222
+    },
+    {
+      "iteration": 3,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0028
+    },
+    {
+      "iteration": 3,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0017
+    },
+    {
+      "iteration": 3,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 3,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0025
+    },
+    {
+      "iteration": 4,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0027
+    },
+    {
+      "iteration": 4,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0157
+    },
+    {
+      "iteration": 4,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0214
+    },
+    {
+      "iteration": 4,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0032
+    },
+    {
+      "iteration": 4,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0016
+    },
+    {
+      "iteration": 4,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 4,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0025
+    },
+    {
+      "iteration": 5,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0035
+    },
+    {
+      "iteration": 5,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0163
+    },
+    {
+      "iteration": 5,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0203
+    },
+    {
+      "iteration": 5,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.002
+    },
+    {
+      "iteration": 5,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0014
+    },
+    {
+      "iteration": 5,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0208
+    },
+    {
+      "iteration": 5,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 6,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0033
+    },
+    {
+      "iteration": 6,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0168
+    },
+    {
+      "iteration": 6,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0206
+    },
+    {
+      "iteration": 6,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0019
+    },
+    {
+      "iteration": 6,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0015
+    },
+    {
+      "iteration": 6,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0019
+    },
+    {
+      "iteration": 6,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0023
+    },
+    {
+      "iteration": 7,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 7,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0159
+    },
+    {
+      "iteration": 7,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0235
+    },
+    {
+      "iteration": 7,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0023
+    },
+    {
+      "iteration": 7,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0017
+    },
+    {
+      "iteration": 7,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0021
+    },
+    {
+      "iteration": 7,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0025
+    },
+    {
+      "iteration": 8,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0028
+    },
+    {
+      "iteration": 8,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0166
+    },
+    {
+      "iteration": 8,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0202
+    },
+    {
+      "iteration": 8,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0019
+    },
+    {
+      "iteration": 8,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0016
+    },
+    {
+      "iteration": 8,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0019
+    },
+    {
+      "iteration": 8,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 9,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0031
+    },
+    {
+      "iteration": 9,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0178
+    },
+    {
+      "iteration": 9,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0208
+    },
+    {
+      "iteration": 9,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 9,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0016
+    },
+    {
+      "iteration": 9,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0021
+    },
+    {
+      "iteration": 9,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 10,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0025
+    },
+    {
+      "iteration": 10,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0155
+    },
+    {
+      "iteration": 10,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0197
+    },
+    {
+      "iteration": 10,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0019
+    },
+    {
+      "iteration": 10,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0015
+    },
+    {
+      "iteration": 10,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.002
+    },
+    {
+      "iteration": 10,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 11,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0026
+    },
+    {
+      "iteration": 11,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0156
+    },
+    {
+      "iteration": 11,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0197
+    },
+    {
+      "iteration": 11,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.002
+    },
+    {
+      "iteration": 11,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0014
+    },
+    {
+      "iteration": 11,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.002
+    },
+    {
+      "iteration": 11,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0028
+    },
+    {
+      "iteration": 12,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0048
+    },
+    {
+      "iteration": 12,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0176
+    },
+    {
+      "iteration": 12,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.021
+    },
+    {
+      "iteration": 12,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 12,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0016
+    },
+    {
+      "iteration": 12,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0021
+    },
+    {
+      "iteration": 12,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0029
+    },
+    {
+      "iteration": 13,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0034
+    },
+    {
+      "iteration": 13,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0159
+    },
+    {
+      "iteration": 13,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0205
+    },
+    {
+      "iteration": 13,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0021
+    },
+    {
+      "iteration": 13,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0014
+    },
+    {
+      "iteration": 13,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0019
+    },
+    {
+      "iteration": 13,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0021
+    },
+    {
+      "iteration": 14,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 14,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0159
+    },
+    {
+      "iteration": 14,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0194
+    },
+    {
+      "iteration": 14,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.002
+    },
+    {
+      "iteration": 14,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0014
+    },
+    {
+      "iteration": 14,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0018
+    },
+    {
+      "iteration": 14,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.002
+    },
+    {
+      "iteration": 15,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 15,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0152
+    },
+    {
+      "iteration": 15,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0193
+    },
+    {
+      "iteration": 15,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0019
+    },
+    {
+      "iteration": 15,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0015
+    },
+    {
+      "iteration": 15,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0029
+    },
+    {
+      "iteration": 15,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0023
+    },
+    {
+      "iteration": 16,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0033
+    },
+    {
+      "iteration": 16,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0162
+    },
+    {
+      "iteration": 16,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0206
+    },
+    {
+      "iteration": 16,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.002
+    },
+    {
+      "iteration": 16,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0015
+    },
+    {
+      "iteration": 16,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0018
+    },
+    {
+      "iteration": 16,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 17,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0025
+    },
+    {
+      "iteration": 17,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0156
+    },
+    {
+      "iteration": 17,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0196
+    },
+    {
+      "iteration": 17,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0018
+    },
+    {
+      "iteration": 17,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0014
+    },
+    {
+      "iteration": 17,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0018
+    },
+    {
+      "iteration": 17,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 18,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0114
+    },
+    {
+      "iteration": 18,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0258
+    },
+    {
+      "iteration": 18,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0264
+    },
+    {
+      "iteration": 18,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0047
+    },
+    {
+      "iteration": 18,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 18,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0029
+    },
+    {
+      "iteration": 18,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0029
+    },
+    {
+      "iteration": 19,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0043
+    },
+    {
+      "iteration": 19,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0189
+    },
+    {
+      "iteration": 19,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0226
+    },
+    {
+      "iteration": 19,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0026
+    },
+    {
+      "iteration": 19,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0017
+    },
+    {
+      "iteration": 19,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 19,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0026
+    },
+    {
+      "iteration": 20,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0028
+    },
+    {
+      "iteration": 20,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0166
+    },
+    {
+      "iteration": 20,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0204
+    },
+    {
+      "iteration": 20,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 20,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0015
+    },
+    {
+      "iteration": 20,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.002
+    },
+    {
+      "iteration": 20,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0023
+    },
+    {
+      "iteration": 21,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0025
+    },
+    {
+      "iteration": 21,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0156
+    },
+    {
+      "iteration": 21,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0271
+    },
+    {
+      "iteration": 21,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0054
+    },
+    {
+      "iteration": 21,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 21,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0027
+    },
+    {
+      "iteration": 21,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0031
+    },
+    {
+      "iteration": 22,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0053
+    },
+    {
+      "iteration": 22,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0458
+    },
+    {
+      "iteration": 22,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0246
+    },
+    {
+      "iteration": 22,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0026
+    },
+    {
+      "iteration": 22,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 22,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0051
+    },
+    {
+      "iteration": 22,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0034
+    },
+    {
+      "iteration": 23,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0054
+    },
+    {
+      "iteration": 23,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0229
+    },
+    {
+      "iteration": 23,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0507
+    },
+    {
+      "iteration": 23,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0028
+    },
+    {
+      "iteration": 23,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0017
+    },
+    {
+      "iteration": 23,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 23,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0023
+    },
+    {
+      "iteration": 24,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0027
+    },
+    {
+      "iteration": 24,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0161
+    },
+    {
+      "iteration": 24,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0201
+    },
+    {
+      "iteration": 24,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 24,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0014
+    },
+    {
+      "iteration": 24,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0019
+    },
+    {
+      "iteration": 24,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    },
+    {
+      "iteration": 25,
+      "scenario": "Routine sign-in",
+      "passed": true,
+      "expected_findings": [],
+      "observed_findings": [],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0025
+    },
+    {
+      "iteration": 25,
+      "scenario": "Authentication anomaly",
+      "passed": true,
+      "expected_findings": [
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 5,
+      "observed_unique_events": 5,
+      "processing_ms": 0.0157
+    },
+    {
+      "iteration": 25,
+      "scenario": "Correlated authentication findings",
+      "passed": true,
+      "expected_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "observed_findings": [
+        "Remote logon after failures",
+        "Repeated failed logons"
+      ],
+      "expected_incidents": 1,
+      "observed_incidents": 1,
+      "expected_unique_events": 6,
+      "observed_unique_events": 6,
+      "processing_ms": 0.0206
+    },
+    {
+      "iteration": 25,
+      "scenario": "Endpoint protection finding",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0021
+    },
+    {
+      "iteration": 25,
+      "scenario": "System change review",
+      "passed": true,
+      "expected_findings": [
+        "Service installation"
+      ],
+      "observed_findings": [
+        "Service installation"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0015
+    },
+    {
+      "iteration": 25,
+      "scenario": "Audit integrity finding",
+      "passed": true,
+      "expected_findings": [
+        "Security log cleared"
+      ],
+      "observed_findings": [
+        "Security log cleared"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0024
+    },
+    {
+      "iteration": 25,
+      "scenario": "Repeated evidence deduplication",
+      "passed": true,
+      "expected_findings": [
+        "Defender detection"
+      ],
+      "observed_findings": [
+        "Defender detection"
+      ],
+      "expected_incidents": 0,
+      "observed_incidents": 0,
+      "expected_unique_events": 1,
+      "observed_unique_events": 1,
+      "processing_ms": 0.0022
+    }
+  ],
+  "limitations": "Fixture agreement only. No actual detection-rate or live alert latency measurement; timing is in-process ingestion, RSS includes the entire app and peak is sampled."
+}
