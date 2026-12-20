@@ -15,8 +15,9 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Check out reviewed defensive source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
+          ref: refs/heads/main
           persist-credentials: false
       - name: Set up x64 Python 3.12
         uses: actions/setup-python@v5
