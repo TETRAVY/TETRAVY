@@ -20,6 +20,18 @@ jobs:
         with:
           python-version: '3.12'
           architecture: x64
+      - name: Extract TETRAVY 1.0.8 Classic source
+        shell: pwsh
+        run: |
+          $zip = Get-ChildItem -File -Filter "*1.0.8*Classic*.zip"
+          if (@($zip).Count -ne 1) {
+            throw "Expected one Classic 1.0.8 source ZIP."
+          }
+          Expand-Archive -LiteralPath $zip.FullName -DestinationPath . -Force
+          if (!(Test-Path "main.py")) {
+            throw "main.py missing after extraction."
+          }
+          Write-Host "TETRAVY 1.0.8 extracted successfully."
       - name: Install dependencies and run tests
         shell: pwsh
         run: |
