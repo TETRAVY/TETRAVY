@@ -1,0 +1,91 @@
+name: Build TETRAVY Defensive Windows x64
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - name: Check out reviewed defensive source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up x64 Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Install dependencies and run tests
+        shell: pwsh
+        run: |
+          python -m pip install -r requirements-build.txt
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
+          python -m unittest discover -s tests -v
+          if ($LASTEXITCODE -ne 0) { throw 'Unit tests failed.' }
+      - name: Compile Windows executable
+        shell: pwsh
+        run: |
+          python -m PyInstaller --noconfirm --clean --onedir --windowed --name TETRAVY-Defensive --collect-all tzdata --collect-all pyttsx3 --hidden-import pyttsx3.drivers.sapi5 main.py
+          if ($LASTEXITCODE -ne 0) { throw 'Windows compilation failed.' }
+          if (!(Test-Path 'dist\TETRAVY-Defensive\TETRAVY-Defensive.exe')) { throw 'Executable missing.' }
+      - name: Check Windows binary and bundled runtime
+        shell: pwsh
+        run: |
+          $exe = (Resolve-Path 'dist\TETRAVY-Defensive\TETRAVY-Defensive.exe').Path
+          $bytes = [System.IO.File]::ReadAllBytes($exe)
+          if ($bytes[0] -ne 77 -or $bytes[1] -ne 90) { throw 'Invalid executable header.' }
+          $pe = [System.BitConverter]::ToInt32($bytes,60)
+          if ($pe -lt 64 -or $pe+6 -gt $bytes.Length) { throw 'Invalid PE offset.' }
+          if ([System.BitConverter]::ToUInt32($bytes,$pe) -ne 0x4550 -or [System.BitConverter]::ToUInt16($bytes,$pe+4) -ne 0x8664) { throw 'Expected Windows x64 PE.' }
+          $report = Join-Path $env:RUNNER_TEMP 'tetravy-runtime-check.json'
+          $p = Start-Process -FilePath $exe -ArgumentList @('--self-test', ('"' + $report + '"')) -PassThru
+          if (!$p.WaitForExit(30000)) {
+            $p.Kill()
+            throw 'Frozen runtime smoke test timed out.'
+          }
+          if ($p.ExitCode -ne 0 -or !(Test-Path $report)) { throw 'Frozen runtime smoke test failed.' }
+          $result=Get-Content -Raw -LiteralPath $report | ConvertFrom-Json
+          if ($result.fixture_passed -ne 7 -or $result.fixture_total -ne 7) { throw 'Frozen runtime fixtures failed.' }
+      - name: Package full Windows application and checksums
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path candidate -Force | Out-Null
+          $zip = 'candidate\TETRAVY-Defensive-Alpha-1.0.8-Windows-x64.zip'
+          Compress-Archive -Path 'dist\TETRAVY-Defensive' -DestinationPath $zip -CompressionLevel Optimal
+          Copy-Item -LiteralPath README.md -Destination candidate
+          Copy-Item -LiteralPath (Join-Path $env:RUNNER_TEMP 'tetravy-runtime-check.json') -Destination candidate
+          python -m pip freeze | Out-File -Encoding utf8 candidate\BUILD-DEPENDENCIES.txt
+      - name: Compile installer if Inno Setup is available
+        shell: pwsh
+        run: |
+          $compiler = Join-Path ${env:ProgramFiles(x86)} 'Inno Setup 6\ISCC.exe'
+          if (!(Test-Path $compiler)) {
+            $cmd = Get-Command ISCC.exe -ErrorAction SilentlyContinue
+            if ($cmd) { $compiler = $cmd.Source }
+          }
+          if (!(Test-Path $compiler)) {
+            Write-Warning 'Inno Setup unavailable; the full Windows ZIP is still built.'
+          } else {
+            & $compiler installer.iss
+            if ($LASTEXITCODE -ne 0) { throw 'Installer compilation failed.' }
+            Copy-Item -Path 'release\*.exe' -Destination candidate
+          }
+      - name: Create SHA-256 manifest
+        shell: pwsh
+        run: |
+          Get-ChildItem candidate -File | Where-Object { $_.Extension -in '.zip','.exe' } | Sort-Object Name | ForEach-Object {
+            $hash = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $($_.Name)"
+          } | Set-Content -Path candidate\SHA256SUMS.txt -Encoding ascii
+      - name: Upload unsigned Windows release candidate
+        uses: actions/upload-artifact@v4
+        with:
+          name: TETRAVY-Defensive-1.0.8-Windows-Candidate
+          path: candidate/
+          if-no-files-found: error
+          retention-days: 14
