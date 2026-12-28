@@ -6,7 +6,7 @@ One local assistant for security, network and system checks on Windows. Ask “W
 
 [![Download free for Windows x64](https://img.shields.io/badge/Download_free_for_Windows_x64-14634f?style=for-the-badge)](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.9)
 
-**Free download · $0 for every feature in preview 1.0.9.** No account, no card, no subscription and no API key. [Pricing and license status](https://tetravy.com/#pricing)
+**Free download · $0 for every feature in preview 1.0.9.** No account, no card, no subscription and no API key. [Pricing and license status](https://tetravy.com/pricing)
 
 **Unsigned alpha.** [Direct ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.9/TETRAVY-1.0.9-Winter-Edition-Windows-x64.zip) · [Verify before opening](#verifying-the-download) · [Requirements](#requirements) · [FAQ](#faq)
 
@@ -16,6 +16,8 @@ One local assistant for security, network and system checks on Windows. Ask “W
 
 [![The Tetravy holographic assistant, local chat, session counts and city globe on Windows](https://tetravy.com/winter.webp)](https://tetravy.com/winter.webp)
 
+*After a local chat, the center panel shows “chat request finished.” The globe shows Los Angeles with weather off.* [Enlarge the screenshot](https://tetravy.com/winter.webp)
+
 <!-- Add approved screenshots of Local Network, Resource Monitor and Purple Intel here. Remove personal identifiers before publishing. -->
 
 - Type `network info` to check this PC’s IP addresses and DNS settings.
@@ -23,7 +25,11 @@ One local assistant for security, network and system checks on Windows. Ask “W
 - Voice and captions are available. Voice is off by default and online speech requires internet access.
 - The seasonal Santa Tracker is a simulation with 24 destinations.
 
-As of December 28, 2026, GitHub lists 3 releases, 1 contributor and 1 star. The Windows ZIPs have 4 downloads across two versions. This count excludes checksum files.
+**GitHub activity · December 28, 2026**
+
+**4 Windows ZIP downloads** · [3 releases](https://github.com/TETRAVY/TETRAVY/releases) · [1 contributor](https://github.com/TETRAVY/TETRAVY/graphs/contributors) · [1 star](https://github.com/TETRAVY/TETRAVY/stargazers)
+
+One download of 1.0.9 and three of 1.0.5. These counts exclude checksum files and can include repeat downloads.
 
 [Latest entry](https://tetravy.com/changelog#v109) · [CHANGELOG.md](https://tetravy.com/CHANGELOG.md) · [Read the changelog](https://tetravy.com/changelog) · [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.9)
 
@@ -62,9 +68,13 @@ a6dc54ae2688bc858258b1002aae58d5aad4eab8c01a640333aa94cd8f9509be
 
 Stop on mismatch. A match confirms file integrity only. There is no publisher signature. If SmartScreen warns you, inspect **More info** and choose **Don’t run** if unsure. If you trust the release, extract the entire ZIP and keep `_internal` next to `TETRAVY-1.0.9.exe`.
 
-[Security notes and Windows warnings](https://tetravy.com/security) · No signing date has been announced.
+A code signature would let Windows verify who signed the app and whether it changed after signing. The 1.0.9 executable is unsigned. If you need a verified publisher, wait for a signed release. [Security notes and Windows warnings](https://tetravy.com/security)
+
+<!-- Add the confirmed reason and target release for signing here and in the FAQ. -->
 
 ## Privacy
+
+Need a zero-telemetry setup? Local checks work offline. Keep online features off and review what each one sends before enabling it.
 
 - **Read locally** — Defender status, local IP addresses, DNS settings and resource use. Network checks read this PC only.
 - **Stay local** — Typed chat and optional saved history. Leave online voice off to keep replies on the PC.
@@ -72,14 +82,18 @@ Stop on mismatch. A match confirms file integrity only. There is no publisher si
 
 ## Which Windows tool should I use?
 
-If an app looks suspicious, scan it with Windows Security. Use Tetravy to check Defender status and DNS settings. For outbound connections by process, use Windows Resource Monitor.
+Worried about an infostealer? Scan the file with Windows Security. Tetravy checks Defender status and DNS settings. It can’t run a second-opinion scan for malware. For outbound connections by process, use Windows Resource Monitor.
 
 | Windows preview or subscription | Price |
 | --- | --- |
 | Tetravy 1.0.9, all included features | $0 |
 | [CyberAssistant.AI monthly plan](https://www.cyberassistant.ai/pricing/) | £4/month |
 
-[Compare CyberAssistant.AI](https://tetravy.com/vs/cyberassistant) · [Compare Windows Defender](https://tetravy.com/vs/defender)
+[Compare CyberAssistant.AI](https://tetravy.com/vs/cyberassistant)
+
+[Compare Windows Defender](https://tetravy.com/vs/defender)
+
+[Compare PowerShell and netstat](https://tetravy.com/vs/powershell)
 
 ## 🚀 Development roadmap
 
@@ -97,11 +111,12 @@ I’m **Joshua Avina**. I built Tetravy for capture-the-flag challenges and bug 
 
 ## What users say
 
-Tried the preview? Share one sentence about your setup, what you checked and what changed. Include a first name and role you’re comfortable sharing and say whether we may quote you.
-
-[Describe your setup and what you checked](https://github.com/TETRAVY/TETRAVY/issues/new?title=My+Tetravy+setup&body=Windows+version+and+Tetravy+version%3A%0A%0AWhat+I+wanted+to+check%3A%0A%0AWhat+I+tried+and+what+I+learned%3A%0A%0AMay+Tetravy+quote+this+publicly%3F+No%2C+unless+I+change+this+answer.%0A%0APlease+remove+IP+addresses%2C+hostnames%2C+logs+and+personal+details+before+posting.). This is public. Leave out personal details and logs.
-
-<!-- Repeat for three approved stories: “What changed” — First name, role, date. Confirm permission before publishing each quote or avatar. -->
+<!-- Publish only with explicit permission. Keep the dated issue as the source for each entry.
+1. First name, role: “What I checked and what changed.”
+2. First name, role: “What I checked and what changed.”
+3. First name, role: “What I checked and what changed.”
+-->
+Tried the preview? [Tell us what you checked and what changed](https://github.com/TETRAVY/TETRAVY/issues/new?title=My+Tetravy+preview+experience&body=This+issue+is+public.+Leave+out+logs%2C+addresses%2C+screenshots+with+private+data+and+contact+details.%0A%0AWindows+and+Tetravy+versions%3A%0A%0AOne+sentence+in+your+own+words+%E2%80%94+what+did+you+check+and+what+changed%3F%0A%0AFirst+name+and+role+for+attribution+%28optional%29%3A%0A%0AMay+Tetravy+publish+your+sentence+with+that+name+and+role+on+GitHub+and+tetravy.com%3F+No%2C+unless+I+change+this+answer+to+Yes.). One sentence is enough. GitHub issues are public. Leave out logs and private details. We’ll ask for your permission before quoting you.
 
 ## FAQ
 
@@ -122,10 +137,14 @@ No. All preview features are free. There’s no subscription to cancel.
 
 Use Windows 11 x64 for the 1.0.9 preview. Extract the whole ZIP before opening the app.
 
+**When will the Windows build be signed?**
+
+There’s no confirmed release date for a signed build. Check the [release notes](https://github.com/TETRAVY/TETRAVY/releases) for signing status before you download.
+
 **How do I uninstall it?**
 
 To erase saved chat first, use `clear native memory` in the app. Close Tetravy and delete the extracted folder. Deleting that folder alone leaves separately stored chat history on your PC.
 
 [More questions about Windows security and setup](https://tetravy.com/#docs)
 
-[Website](https://tetravy.com/) · [Releases](https://github.com/TETRAVY/TETRAVY/releases) · [Installation guide](https://tetravy.com/#install) · [Issues](https://github.com/TETRAVY/TETRAVY/issues) · [Roadmap](https://tetravy.com/#roadmap)
+[Website](https://tetravy.com/) · [Documentation index](https://tetravy.com/llms.txt) · [Releases](https://github.com/TETRAVY/TETRAVY/releases) · [Installation guide](https://tetravy.com/install) · [Issues](https://github.com/TETRAVY/TETRAVY/issues) · [Roadmap](https://tetravy.com/#roadmap)
