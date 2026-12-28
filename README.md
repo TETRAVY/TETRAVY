@@ -1,31 +1,37 @@
-# TETRAVY
+# TETRAVY — Your Personal Cybersecurity AI Assistant for Windows
 
-## Your Personal Cybersecurity AI Assistant
-
-One local assistant for security, network and system checks on Windows. Ask “What’s my DNS?”, check whether Defender is on and see what’s happening to CPU and RAM while your model runs. You can do all three without juggling tools or uploading private logs.
+On your own PC, ask “What’s my DNS?”, check whether Defender is on and see what’s happening to CPU and RAM while your model runs. You can do all three without juggling tools or uploading private logs.
 
 [![Download free for Windows x64](https://img.shields.io/badge/Download_free_for_Windows_x64-14634f?style=for-the-badge)](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.9)
 
 **Free download · $0 for every feature in preview 1.0.9.** No account, no card, no subscription and no API key. [Pricing and license status](https://tetravy.com/pricing)
 
-**Unsigned alpha.** [Direct ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.9/TETRAVY-1.0.9-Winter-Edition-Windows-x64.zip) · [Verify before opening](#verifying-the-download) · [Requirements](#requirements) · [FAQ](#faq)
+**Unsigned alpha.** [Verify before opening](#verifying-the-download).
 
 **What stays on my PC?** Local checks read your settings on this machine. Typed chat and saved history stay here. Online speech and weather are off by default. [See what optional features send](#privacy).
 
 ## ❄️ Latest release — v1.0.9 Winter Edition
 
+[Direct ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.9/TETRAVY-1.0.9-Winter-Edition-Windows-x64.zip) · [Install guide](https://tetravy.com/install) · [Requirements](#requirements) · [FAQ](#faq)
+
 [![The Tetravy holographic assistant, local chat, session counts and city globe on Windows](https://tetravy.com/winter.webp)](https://tetravy.com/winter.webp)
 
 *After a local chat, the center panel shows “chat request finished.” The globe shows Los Angeles with weather off.* [Enlarge the screenshot](https://tetravy.com/winter.webp)
 
-<!-- Add approved screenshots of Local Network, Resource Monitor and Purple Intel here. Remove personal identifiers before publishing. -->
+<!-- Insert only real, redacted 1.0.9 captures here. Label the relevant field in each image.
+Blue: Defender status after checking Windows Security. Caption the actual protection state.
+Red: “my DNS” result. Mask IPs and hostnames. Caption which adapter was checked.
+Resource: CPU history before and after starting a local model. Caption the measured change.
+-->
 
 - Type `network info` to check this PC’s IP addresses and DNS settings.
-- Watch CPU history while you run a local model.
+- Compare CPU history before and after you start a local model to see whether it coincides with a slowdown.
 - Voice and captions are available. Voice is off by default and online speech requires internet access.
 - The seasonal Santa Tracker is a simulation with 24 destinations.
 
 **GitHub activity · December 28, 2026**
+
+<!-- Add a verified independent listing or review here as [Publication — article title](source URL) · publication date. -->
 
 **4 Windows ZIP downloads** · [3 releases](https://github.com/TETRAVY/TETRAVY/releases) · [1 contributor](https://github.com/TETRAVY/TETRAVY/graphs/contributors) · [1 star](https://github.com/TETRAVY/TETRAVY/stargazers)
 
@@ -35,8 +41,8 @@ One download of 1.0.9 and three of 1.0.5. These counts exclude checksum files an
 
 ## 🧠 Core Architecture
 
-- 🔵 **Blue** — Check Defender and firewall status or review recent errors after a crash.
-- 🔴 **Red** — Ask “my DNS” to see which servers your PC uses on your home network.
+- 🔵 **Blue** — Seeing “Threat service has stopped”? Check whether Defender is running before trying another fix. Review recent errors after a crash.
+- 🔴 **Red** — Ask “my DNS” to check whether your PC uses the DNS servers you expected on your home network.
 - 🟣 **Purple** — Look up a vulnerability and check which versions the vendor says are affected.
 - ⚙️ **Resource** — Watch CPU, RAM and disk use. Open Task Manager for GPU status.
 - 🌎 **Geo** — Select a city to see local time or request weather and news.
@@ -105,13 +111,14 @@ Worried about an infostealer? Scan the file with Windows Security. Tetravy check
 
 TETRAVY is for individual users who run their own machine. It is not an enterprise security platform and does not ship a signed installer.
 
+<!-- Link Joshua's name to a confirmed public founder profile when available. -->
 I’m **Joshua Avina**. I built Tetravy for capture-the-flag challenges and bug bounty work because I wanted to check my own PC without juggling separate tools or sharing private logs.
 
 [Project activity](https://github.com/TETRAVY/TETRAVY/commits/main/) · [Contact me through GitHub Issues](https://github.com/TETRAVY/TETRAVY/issues)
 
 ## What users say
 
-<!-- Publish only with explicit permission. Keep the dated issue as the source for each entry.
+<!-- Replace the invitation with three approved one-sentence accounts from preview users. Link the dated source for each and confirm permission to publish both name and role.
 1. First name, role: “What I checked and what changed.”
 2. First name, role: “What I checked and what changed.”
 3. First name, role: “What I checked and what changed.”
@@ -131,6 +138,10 @@ The built-in engine runs on the CPU. You don’t need a dedicated GPU, Ollama or
 **Is this a paid trial?**
 
 No. All preview features are free. There’s no subscription to cancel.
+
+**Can I modify or redistribute the desktop app?**
+
+No desktop app license has been published. [Ask the developer](https://github.com/TETRAVY/TETRAVY/issues) before modifying or redistributing the preview.
 <!-- Link the approved license here when the owner confirms usage and redistribution terms. -->
 
 **Which Windows version should I use?**
