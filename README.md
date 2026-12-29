@@ -2,21 +2,23 @@
 
 On your own PC, ask “What’s my DNS?”, check whether Defender is on and see what’s happening to CPU and RAM while your model runs. You can do all three without juggling tools or uploading private logs.
 
-[![Download free for Windows x64](https://img.shields.io/badge/Download_free_for_Windows_x64-14634f?style=for-the-badge)](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.9)
+[![Download free for Windows x64](https://img.shields.io/badge/Download_free_for_Windows_x64-14634f?style=for-the-badge)](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10)
 
-**Free download · $0 for every feature in preview 1.0.9.** No account, no card, no subscription and no API key. [Pricing and license status](https://tetravy.com/pricing)
+**Free download · $0 for every feature in preview 1.0.10.** No account, no card, no subscription and no API key. [Pricing and license status](https://tetravy.com/pricing)
 
 **Unsigned alpha.** [Verify before opening](#verifying-the-download).
 
 **What stays on my PC?** Local checks read your settings on this machine. Typed chat and saved history stay here. Online speech and weather are off by default. [See what optional features send](#privacy).
 
-## ❄️ Latest release — v1.0.9 Winter Edition
+## Latest release — v1.0.10 for Windows x64
 
-[Direct ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.9/TETRAVY-1.0.9-Winter-Edition-Windows-x64.zip) · [Install guide](https://tetravy.com/install) · [Requirements](#requirements) · [FAQ](#faq)
+[Download Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10/Tetravy.exe) · [Windows ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10/TETRAVY-1.0.10-Windows-x64.zip) · [SHA-256 checksums](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10/SHA256SUMS.txt)
+
+Download either the EXE or the ZIP. Both contain the same standalone app with Qwen2.5-0.5B-Instruct bundled for local chat. Verify your download below. If you chose the ZIP, extract it first. Open `Tetravy.exe` and allow time for the app to unpack into temporary storage on startup.
 
 [![The Tetravy holographic assistant, local chat, session counts and city globe on Windows](https://tetravy.com/winter.webp)](https://tetravy.com/winter.webp)
 
-*After a local chat, the center panel shows “chat request finished.” The globe shows Los Angeles with weather off.* [Enlarge the screenshot](https://tetravy.com/winter.webp)
+*Earlier preview (1.0.9). After a local chat, the center panel shows “chat request finished.” The globe shows Los Angeles with weather off.* [Enlarge the screenshot](https://tetravy.com/winter.webp)
 
 <!-- Insert only real, redacted 1.0.9 captures here. Label the relevant field in each image.
 Blue: Defender status after checking Windows Security. Caption the actual protection state.
@@ -27,17 +29,8 @@ Resource: CPU history before and after starting a local model. Caption the measu
 - Type `network info` to check this PC’s IP addresses and DNS settings.
 - Compare CPU history before and after you start a local model to see whether it coincides with a slowdown.
 - Voice and captions are available. Voice is off by default and online speech requires internet access.
-- The seasonal Santa Tracker is a simulation with 24 destinations.
 
-**GitHub activity · December 28, 2026**
-
-<!-- Add a verified independent listing or review here as [Publication — article title](source URL) · publication date. -->
-
-**4 Windows ZIP downloads** · [3 releases](https://github.com/TETRAVY/TETRAVY/releases) · [1 contributor](https://github.com/TETRAVY/TETRAVY/graphs/contributors) · [1 star](https://github.com/TETRAVY/TETRAVY/stargazers)
-
-One download of 1.0.9 and three of 1.0.5. These counts exclude checksum files and can include repeat downloads.
-
-[Latest entry](https://tetravy.com/changelog#v109) · [CHANGELOG.md](https://tetravy.com/CHANGELOG.md) · [Read the changelog](https://tetravy.com/changelog) · [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.9)
+[Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10) · [All releases](https://github.com/TETRAVY/TETRAVY/releases)
 
 ## 🧠 Core Architecture
 
@@ -51,30 +44,28 @@ One download of 1.0.9 and three of 1.0.5. These counts exclude checksum files an
 
 ## Requirements
 
-- **Windows 11 x64.** Extract the entire folder before opening the app.
-- **Local chat.** Version 1.0.9 has a built-in rule-based engine. Ollama isn’t required.
+- **Windows 11 x64** with an AVX2-capable CPU.
+- **Local chat.** Python and the model are included. No separate Ollama installation is required.
 - **Hardware.** The built-in checks run on the CPU without a dedicated GPU. Minimum RAM hasn’t been established.
 - **Microphone.** Optional local speech recognition requires a separate Vosk model.
 
 ## Verifying the download
 
-Open PowerShell in the download folder and run the following command.
+In PowerShell, run the command for the file you downloaded. Compare the result with the matching SHA-256 value below.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\TETRAVY-1.0.9-Winter-Edition-Windows-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Tetravy.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\TETRAVY-1.0.10-Windows-x64.zip'
 ```
-
-Compare the result with this SHA-256 from GitHub.
 
 ```text
-a6dc54ae2688bc858258b1002aae58d5aad4eab8c01a640333aa94cd8f9509be
+9ef920acfa6daef11047d54a7bf0e03ba710f4c5c733bb5a5105d5c95f51ca76  Tetravy.exe
+496eccb2caaedd823b8b06c5014c741ccc5603efcc07b9c3ae983555217c9600  TETRAVY-1.0.10-Windows-x64.zip
 ```
 
-[Checksums for all published assets](https://tetravy.com/SHA256SUMS.txt)
+Stop if the values differ. A match confirms file integrity only. If SmartScreen warns you, choose **Don’t run** if unsure.
 
-Stop on mismatch. A match confirms file integrity only. There is no publisher signature. If SmartScreen warns you, inspect **More info** and choose **Don’t run** if unsure. If you trust the release, extract the entire ZIP and keep `_internal` next to `TETRAVY-1.0.9.exe`.
-
-A code signature would let Windows verify who signed the app and whether it changed after signing. The 1.0.9 executable is unsigned. If you need a verified publisher, wait for a signed release. [Security notes and Windows warnings](https://tetravy.com/security)
+A code signature would let Windows verify who signed the app and whether it changed after signing. The 1.0.10 executable is unsigned. If you need a verified publisher, wait for a signed release. [Security notes and Windows warnings](https://tetravy.com/security)
 
 <!-- Add the confirmed reason and target release for signing here and in the FAQ. -->
 
@@ -92,7 +83,7 @@ Worried about an infostealer? Scan the file with Windows Security. Tetravy check
 
 | Windows preview or subscription | Price |
 | --- | --- |
-| Tetravy 1.0.9, all included features | $0 |
+| Tetravy 1.0.10, all included features | $0 |
 | [CyberAssistant.AI monthly plan](https://www.cyberassistant.ai/pricing/) | £4/month |
 
 [Compare CyberAssistant.AI](https://tetravy.com/vs/cyberassistant)
@@ -146,7 +137,7 @@ No desktop app license has been published. [Ask the developer](https://github.co
 
 **Which Windows version should I use?**
 
-Use Windows 11 x64 for the 1.0.9 preview. Extract the whole ZIP before opening the app.
+Use Windows 11 x64 with AVX2 support. Only the ZIP download needs extraction.
 
 **When will the Windows build be signed?**
 
@@ -154,7 +145,7 @@ There’s no confirmed release date for a signed build. Check the [release notes
 
 **How do I uninstall it?**
 
-To erase saved chat first, use `clear native memory` in the app. Close Tetravy and delete the extracted folder. Deleting that folder alone leaves separately stored chat history on your PC.
+To erase saved chat first, use `clear native memory` in the app. Close Tetravy and delete the downloaded EXE or extracted folder. Deleting that folder alone leaves separately stored chat history on your PC.
 
 [More questions about Windows security and setup](https://tetravy.com/#docs)
 
