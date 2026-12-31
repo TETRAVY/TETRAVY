@@ -1,25 +1,44 @@
-# Tetravy Desktop
+# Tetravy Desktop for macOS and Windows
 
-Tetravy is a personal cybersecurity assistant with local chat and a desktop companion. On Windows, ask “What’s my DNS?”, check Defender status or watch CPU and memory use while a model runs.
+Tetravy is a free personal cybersecurity assistant for **Apple silicon Macs** and **Windows 11 x64 PCs with AVX2**. Chat with a local AI model, explore security questions and let Tetravy walk across your desktop while you work.
 
-## Download Tetravy Desktop 1.1.0
+[Watch the walking demo](https://tetravy.com/walk.mp4) · [Explore seven interactive demos](https://tetravy.com/#capabilities) · [Try Tetravy Mini in your browser](https://mini.tetravy.com/)
 
-Both desktop downloads are free and include the local chat model. [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.1.0) · [Pricing and license status](https://tetravy.com/pricing)
+## Download Tetravy Desktop 1.1.0 · December 31, 2026
+
+Both builds include the local model. No account or API key is required. [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.1.0) · [Pricing and license status](https://tetravy.com/pricing)
 
 | Platform | Download | Before you start |
 | --- | --- | --- |
+| Mac with Apple silicon | [Mac ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.1.0/Tetravy-1.1.0-Mac-arm64.zip) | Ad hoc signed and unnotarized. Intel Macs are unsupported. |
 | Windows 11 x64 with AVX2 | [Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.1.0/Tetravy.exe) | Unsigned standalone app. |
-| Mac with Apple silicon | [Mac ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.1.0/Tetravy-1.1.0-Mac-arm64.zip) | Extract the ZIP to find `Tetravy.app`. Intel Macs are unsupported. |
 
-[Verify your download](#verifying-the-download) before opening it. GitHub’s automatic source archives don’t include the app. For the earlier Windows EXE or ZIP, see [1.0.10 standalone](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10) and use that release’s checksums.
+[Verify your download](#verifying-the-download) before opening it. GitHub’s automatic source archives don’t include the app. [Check system requirements](https://tetravy.com/requirements).
 
-**Mac compatibility.** The app has an ad hoc signature and lacks Apple Developer ID signing and notarization. macOS may block it. Some Windows tools are unavailable on Mac. Audio, screen capture and desktop behavior still need testing on physical Macs.
+**Before you open the app:** Neither build has a verified publisher. macOS Gatekeeper blocked the Mac build in our test. It has no Apple Developer ID signature and hasn’t been submitted for notarization. Windows SmartScreen may warn about the unsigned EXE. If you’re unsure, keep your protections enabled and use [Mini](https://mini.tetravy.com/) instead.
 
 ## Meet the desktop companion
 
 Minimize the dashboard to let Tetravy walk across your desktop. Click her to park, then right-click to change gear.
 
-## Windows walkthrough
+## Getting started on Mac and Windows
+
+On either platform, try asking “What does DNS do?” in local chat. You can explore the concept without sharing any network details.
+
+### macOS · Apple silicon
+
+- Follow the [Mac installation guide](https://tetravy.com/install#mac) to check the ZIP in Terminal before extracting `Tetravy.app`.
+- To see what’s using your Mac’s CPU or memory, open Activity Monitor. Compare usage before and after a local chat.
+- Screen monitoring needs macOS Screen Recording permission. Audio, screen capture and desktop behavior still need more testing on physical Macs.
+
+### Windows 11 · x64 with AVX2
+
+- Follow the [Windows installation guide](https://tetravy.com/install#windows) to check `Tetravy.exe` in PowerShell.
+- Type `network info` in Tetravy to see this computer’s IP addresses and DNS settings.
+- Check Defender status in Blue Core. Use Task Manager to compare CPU and memory use before and after a local chat.
+
+<details>
+<summary>Earlier Windows screenshot</summary>
 
 [![The Tetravy holographic assistant, local chat, session counts and city globe on Windows](https://tetravy.com/winter.webp)](https://tetravy.com/winter.webp)
 
@@ -31,28 +50,27 @@ Red: “my DNS” result. Mask IPs and hostnames. Caption which adapter was chec
 Resource: CPU history before and after starting a local model. Caption the measured change.
 -->
 
-- Type `network info` to check this PC’s IP addresses and DNS settings.
-- Compare CPU history before and after you start a local model to see whether it coincides with a slowdown.
-- Voice and captions are available. Online speech requires internet access.
+</details>
 
 [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.1.0) · [All releases](https://github.com/TETRAVY/TETRAVY/releases)
 
 ## 🧠 Core Architecture
 
-- 🔵 **Blue** — Seeing “Threat service has stopped”? Check whether Defender is running before trying another fix. Review recent errors after a crash.
-- 🔴 **Red** — Ask “my DNS” to check whether your PC uses the DNS servers you expected on your home network.
+- 🔵 **Blue (Windows)** — Seeing “Threat service has stopped”? Check whether Defender is running before trying another fix. Review recent errors after a crash.
+- 🔴 **Red (Windows DNS example)** — Ask “my DNS” to check whether your PC uses the DNS servers you expected on your home network.
 - 🟣 **Purple** — Look up a vulnerability and check which versions the vendor says are affected.
-- ⚙️ **Resource** — Watch CPU, RAM and disk use. Open Task Manager for GPU status.
+- ⚙️ **Resource** — Explore CPU, RAM and disk usage. For per-app details, use Activity Monitor on macOS or Task Manager on Windows.
 - 🌎 **Geo** — Select a city to see local time or request weather and news.
 - 🧠 **Cognitive** — Check what chat remembers or clear your local history.
 - ⚛️ **Quantum** — Explore a two-qubit simulation on a regular PC.
 
-## Windows requirements
+## System requirements
 
+- **macOS** on an Apple silicon Mac (M-series). Intel Macs are unsupported.
 - **Windows 11 x64** with an AVX2-capable CPU.
 - **Local chat.** Python and the model are included. No separate Ollama installation is required.
 - **Hardware.** The built-in checks run on the CPU without a dedicated GPU. Minimum RAM hasn’t been established.
-- **Microphone.** Optional local speech recognition requires a separate Vosk model.
+- **Windows microphone.** Optional local speech recognition requires a separate Vosk model.
 
 ## Verifying the download
 
@@ -70,7 +88,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\Tetravy.exe'
 shasum -a 256 "Tetravy-1.1.0-Mac-arm64.zip"
 ```
 
-Compare the result with the entry for the same filename. Stop if they differ. A match checks file integrity only. If you’re unsure about a Windows SmartScreen warning, choose **Don’t run**. [Security notes and Windows warnings](https://tetravy.com/security)
+Compare the result with the entry for the same filename. Stop if they differ. A match confirms file integrity only. [Compare your checksum in the browser](https://tetravy.com/install) or [read the security notes](https://tetravy.com/security).
 
 ## Privacy
 
@@ -78,13 +96,15 @@ Monitoring reads a selected screen area and requires Screen Recording permission
 
 Local checks work offline. Keep online features off and review what each one sends before enabling it.
 
-- **Read locally** — Defender status, local IP addresses, DNS settings and resource use. Network checks read this PC only.
-- **Stay local** — Typed chat and optional saved history. Leave online voice off to keep replies on the PC.
+- **Windows checks** — Defender status, local IP addresses, DNS settings and resource use. Network checks read this computer only.
+- **Stay local** — Typed chat and optional saved history. Leave online voice off to keep replies on your Mac or PC.
 - **Sent on request** — Speech sends reply text to Microsoft, weather sends city coordinates to Open-Meteo, and advisory or news lookups query NVD or Google News. [Data details](https://tetravy.com/#privacy)
 
-## Which Windows tool should I use?
+## Which tool should I use on Mac or Windows?
 
-Worried about an infostealer? Scan the file with Windows Security. Tetravy checks Defender status and DNS settings. It can’t run a second-opinion scan for malware. For outbound connections by process, use Windows Resource Monitor.
+On macOS, open **System Settings → Network** and select a network service, then **Details → DNS**. On Windows, ask Tetravy `my dns`. [Compare tools for both platforms](https://tetravy.com/#compare).
+
+**Windows security:** Worried about an infostealer? Scan the file with Windows Security. Tetravy checks Defender status and DNS settings. It can’t run a second-opinion scan for malware. For outbound connections by process, use Windows Resource Monitor.
 
 | Windows software | Price |
 | --- | --- |
@@ -96,6 +116,8 @@ Worried about an infostealer? Scan the file with Windows Security. Tetravy check
 [Compare Windows Defender](https://tetravy.com/vs/defender)
 
 [Compare PowerShell and netstat](https://tetravy.com/vs/powershell)
+
+For the earlier Windows EXE or ZIP, see [1.0.10 standalone](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10) and use that release’s checksums.
 
 ## 🚀 Development roadmap
 
@@ -119,13 +141,15 @@ I’m **Joshua Avina**. I built Tetravy for capture-the-flag challenges and bug 
 2. First name, role: “What I checked and what changed.”
 3. First name, role: “What I checked and what changed.”
 -->
+[Read or write a Mac, Windows or Mini review](https://tetravy.com/reviews). Reviews are public. Leave out personal information, network addresses and logs.
+
 Tried Tetravy? [Tell us what you checked and what changed](https://github.com/TETRAVY/TETRAVY/issues/new?title=My+Tetravy+experience&body=This+issue+is+public.+Leave+out+logs%2C+addresses%2C+screenshots+with+private+data+and+contact+details.%0A%0ADevice+and+Tetravy+versions%3A%0A%0AOne+sentence+in+your+own+words+%E2%80%94+what+did+you+check+and+what+changed%3F%0A%0AFirst+name+and+role+for+attribution+%28optional%29%3A%0A%0AMay+Tetravy+publish+your+sentence+with+that+name+and+role+on+GitHub+and+tetravy.com%3F+No%2C+unless+I+change+this+answer+to+Yes.). One sentence is enough. GitHub issues are public. Leave out logs and private details. We’ll ask for your permission before quoting you.
 
 ## FAQ
 
 **Does anything leave my machine?**
 
-If you previously paired a device, select **Forget phone** to revoke its access. Local checks run on this PC. Online voice sends replies to Microsoft. Weather sends city coordinates to Open-Meteo. Advisory and news searches send queries to NVD and Google News.
+If you previously paired a device, select **Forget phone** to revoke its access. Local checks run on your Mac or PC. Online voice sends replies to Microsoft. Weather sends city coordinates to Open-Meteo. Advisory and news searches send queries to NVD and Google News.
 
 **What hardware do I need?**
 
@@ -140,6 +164,10 @@ No. All included features are free. There’s no subscription to cancel.
 No desktop app license has been published. [Ask the developer](https://github.com/TETRAVY/TETRAVY/issues) before modifying or redistributing the app.
 <!-- Link the approved license here when the owner confirms usage and redistribution terms. -->
 
+**Which Mac version should I use?**
+
+Choose the Apple silicon arm64 ZIP. Windows-only checks such as Microsoft Defender status aren’t available on macOS.
+
 **Which Windows version should I use?**
 
 Use Windows 11 x64 with AVX2 support. Tetravy 1.1.0 runs directly from the EXE.
@@ -148,10 +176,10 @@ Use Windows 11 x64 with AVX2 support. Tetravy 1.1.0 runs directly from the EXE.
 
 There’s no confirmed release date for a signed build. Check the [release notes](https://github.com/TETRAVY/TETRAVY/releases) for signing status before you download.
 
-**How do I uninstall it on Windows?**
+**How do I uninstall Tetravy on Mac or Windows?**
 
-To erase saved chat first, use `clear native memory` in the app. Close Tetravy and delete the downloaded EXE or extracted folder. Deleting that folder alone leaves separately stored chat history on your PC.
+To erase saved chat first, use `clear native memory` in the app. Close Tetravy, then remove `Tetravy.app` on Mac or `Tetravy.exe` on Windows. Deleting the app alone leaves separately stored chat history on your computer.
 
-[More questions about Windows security and setup](https://tetravy.com/#docs)
+[More questions about Mac and Windows setup](https://tetravy.com/#docs)
 
 [Website](https://tetravy.com/) · [Documentation index](https://tetravy.com/llms.txt) · [Releases](https://github.com/TETRAVY/TETRAVY/releases) · [Installation guide](https://tetravy.com/install) · [Issues](https://github.com/TETRAVY/TETRAVY/issues) · [Roadmap](https://tetravy.com/#roadmap)
