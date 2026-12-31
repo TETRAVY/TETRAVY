@@ -2,19 +2,19 @@
 
 Tetravy is a personal cybersecurity assistant with local chat and a desktop companion. On Windows, ask “What’s my DNS?”, check Defender status or watch CPU and memory use while a model runs.
 
-## Download 1.0.10 Preview 16
+## Download Tetravy Desktop 1.0.10 (Build 16)
 
-Both desktop downloads include the local chat model. The preview is free. [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10-preview.16) · [Pricing and license status](https://tetravy.com/pricing)
+Both desktop downloads include the local chat model. Both are free. [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10-preview.16) · [Pricing and license status](https://tetravy.com/pricing)
 
 | Platform | Download | Before you start |
 | --- | --- | --- |
-| Windows 11 x64 with AVX2 | [Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/Tetravy.exe) | Unsigned standalone app. The version inside the app may still say Preview 15. |
+| Windows 11 x64 with AVX2 | [Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/Tetravy.exe) | Unsigned standalone app. The version inside the app may still show build 15. |
 | Mac with Apple silicon | [Mac ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/Tetravy-1.0.10-Mac-Preview-arm64.zip) | Extract the ZIP to find `Tetravy.app`. Intel Macs are unsupported. |
 | iPhone | [Open Tetravy Mini](https://tetravy-mini-pocket.nifty-wand-6372.chatgpt.site/) | Separate web app. Pair it with your desktop over the same home Wi-Fi. |
 
-[Verify your download](#verifying-the-download) before opening it. GitHub’s automatic source archives don’t include the app. For the earlier Windows EXE or ZIP, see [1.0.10 standalone](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10-preview.16) and use that release’s checksums.
+[Verify your download](#verifying-the-download) before opening it. GitHub’s automatic source archives don’t include the app. For the earlier Windows EXE or ZIP, see [1.0.10 standalone](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10) and use that release’s checksums.
 
-**First Mac preview.** The app has an ad hoc signature and lacks Apple Developer ID signing and notarization. macOS may block it. Some Windows tools are unavailable on Mac. Audio, screen capture, pairing and desktop behavior still need testing on physical Macs.
+**Mac compatibility.** The app has an ad hoc signature and lacks Apple Developer ID signing and notarization. macOS may block it. Some Windows tools are unavailable on Mac. Audio, screen capture, pairing and desktop behavior still need testing on physical Macs.
 
 ## Meet the desktop companion
 
@@ -26,7 +26,7 @@ To pair an iPhone, open Mini and compare the certificate fingerprint and pairing
 
 [![The Tetravy holographic assistant, local chat, session counts and city globe on Windows](https://tetravy.com/winter.webp)](https://tetravy.com/winter.webp)
 
-*Earlier preview (1.0.9). After a local chat, the center panel shows “chat request finished.” The globe shows Los Angeles with weather off.* [Enlarge the screenshot](https://tetravy.com/winter.webp)
+*Earlier version (1.0.9). After a local chat, the center panel shows “chat request finished.” The globe shows Los Angeles with weather off.* [Enlarge the screenshot](https://tetravy.com/winter.webp)
 
 <!-- Insert only real, redacted 1.0.9 captures here. Label the relevant field in each image.
 Blue: Defender status after checking Windows Security. Caption the actual protection state.
@@ -38,7 +38,7 @@ Resource: CPU history before and after starting a local model. Caption the measu
 - Compare CPU history before and after you start a local model to see whether it coincides with a slowdown.
 - Voice and captions are available. Online speech requires internet access.
 
-[Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10) · [All releases](https://github.com/TETRAVY/TETRAVY/releases)
+[Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10-preview.16) · [All releases](https://github.com/TETRAVY/TETRAVY/releases)
 
 ## 🧠 Core Architecture
 
@@ -59,7 +59,7 @@ Resource: CPU history before and after starting a local model. Caption the measu
 
 ## Verifying the download
 
-Open [Preview 16 SHA256SUMS.txt](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/SHA256SUMS.txt). In the folder where you saved the download, run the command for your platform.
+Open [Build 16 SHA256SUMS.txt](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/SHA256SUMS.txt). In the folder where you saved the download, run the command for your platform.
 
 **Windows PowerShell**
 
@@ -89,7 +89,7 @@ Local checks work offline. Keep online features off and review what each one sen
 
 Worried about an infostealer? Scan the file with Windows Security. Tetravy checks Defender status and DNS settings. It can’t run a second-opinion scan for malware. For outbound connections by process, use Windows Resource Monitor.
 
-| Windows preview or subscription | Price |
+| Windows software | Price |
 | --- | --- |
 | Tetravy 1.0.10, all included features | $0 |
 | [CyberAssistant.AI monthly plan](https://www.cyberassistant.ai/pricing/) | £4/month |
@@ -117,12 +117,12 @@ I’m **Joshua Avina**. I built Tetravy for capture-the-flag challenges and bug 
 
 ## What users say
 
-<!-- Replace the invitation with three approved one-sentence accounts from preview users. Link the dated source for each and confirm permission to publish both name and role.
+<!-- Replace the invitation with three approved one-sentence accounts from users. Link the dated source for each and confirm permission to publish both name and role.
 1. First name, role: “What I checked and what changed.”
 2. First name, role: “What I checked and what changed.”
 3. First name, role: “What I checked and what changed.”
 -->
-Tried the preview? [Tell us what you checked and what changed](https://github.com/TETRAVY/TETRAVY/issues/new?title=My+Tetravy+preview+experience&body=This+issue+is+public.+Leave+out+logs%2C+addresses%2C+screenshots+with+private+data+and+contact+details.%0A%0ADevice+and+Tetravy+versions%3A%0A%0AOne+sentence+in+your+own+words+%E2%80%94+what+did+you+check+and+what+changed%3F%0A%0AFirst+name+and+role+for+attribution+%28optional%29%3A%0A%0AMay+Tetravy+publish+your+sentence+with+that+name+and+role+on+GitHub+and+tetravy.com%3F+No%2C+unless+I+change+this+answer+to+Yes.). One sentence is enough. GitHub issues are public. Leave out logs and private details. We’ll ask for your permission before quoting you.
+Tried Tetravy? [Tell us what you checked and what changed](https://github.com/TETRAVY/TETRAVY/issues/new?title=My+Tetravy+experience&body=This+issue+is+public.+Leave+out+logs%2C+addresses%2C+screenshots+with+private+data+and+contact+details.%0A%0ADevice+and+Tetravy+versions%3A%0A%0AOne+sentence+in+your+own+words+%E2%80%94+what+did+you+check+and+what+changed%3F%0A%0AFirst+name+and+role+for+attribution+%28optional%29%3A%0A%0AMay+Tetravy+publish+your+sentence+with+that+name+and+role+on+GitHub+and+tetravy.com%3F+No%2C+unless+I+change+this+answer+to+Yes.). One sentence is enough. GitHub issues are public. Leave out logs and private details. We’ll ask for your permission before quoting you.
 
 ## FAQ
 
@@ -136,16 +136,16 @@ The built-in engine runs on the CPU. You don’t need a dedicated GPU, Ollama or
 
 **Is this a paid trial?**
 
-No. All preview features are free. There’s no subscription to cancel.
+No. All included features are free. There’s no subscription to cancel.
 
 **Can I modify or redistribute the desktop app?**
 
-No desktop app license has been published. [Ask the developer](https://github.com/TETRAVY/TETRAVY/issues) before modifying or redistributing the preview.
+No desktop app license has been published. [Ask the developer](https://github.com/TETRAVY/TETRAVY/issues) before modifying or redistributing the app.
 <!-- Link the approved license here when the owner confirms usage and redistribution terms. -->
 
 **Which Windows version should I use?**
 
-Use Windows 11 x64 with AVX2 support. Preview 16 runs directly from the EXE.
+Use Windows 11 x64 with AVX2 support. Build 16 runs directly from the EXE.
 
 **When will the Windows build be signed?**
 
