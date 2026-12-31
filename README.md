@@ -1,20 +1,28 @@
-# TETRAVY — Your Personal Cybersecurity AI Assistant for Windows
+# Tetravy Desktop
 
-On your own PC, ask “What’s my DNS?”, check whether Defender is on and see what’s happening to CPU and RAM while your model runs. You can do all three without juggling tools or uploading private logs.
+Tetravy is a personal cybersecurity assistant with local chat and a desktop companion. On Windows, ask “What’s my DNS?”, check Defender status or watch CPU and memory use while a model runs.
 
-[![Download free for Windows x64](https://img.shields.io/badge/Download_free_for_Windows_x64-14634f?style=for-the-badge)](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10)
+## Download 1.0.10 Preview 16
 
-**Free download · $0 for every feature in preview 1.0.10.** No account, no card, no subscription and no API key. [Pricing and license status](https://tetravy.com/pricing)
+Both desktop downloads include the local chat model. The preview is free. [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10-preview.16) · [Pricing and license status](https://tetravy.com/pricing)
 
-**Unsigned alpha.** [Verify before opening](#verifying-the-download).
+| Platform | Download | Before you start |
+| --- | --- | --- |
+| Windows 11 x64 with AVX2 | [Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/Tetravy.exe) | Unsigned standalone app. The version inside the app may still say Preview 15. |
+| Mac with Apple silicon | [Mac ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/Tetravy-1.0.10-Mac-Preview-arm64.zip) | Extract the ZIP to find `Tetravy.app`. Intel Macs are unsupported. |
+| iPhone | [Open Tetravy Mini](https://tetravy-mini-pocket.nifty-wand-6372.chatgpt.site/) | Separate web app. Pair it with your desktop over the same home Wi-Fi. |
 
-**What stays on my PC?** Local checks read your settings on this machine. Typed chat and saved history stay here. Online speech and weather are off by default. [See what optional features send](#privacy).
+[Verify your download](#verifying-the-download) before opening it. GitHub’s automatic source archives don’t include the app. For the earlier Windows EXE or ZIP, see [1.0.10 standalone](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10-preview.16) and use that release’s checksums.
 
-## Latest release — v1.0.10 for Windows x64
+**First Mac preview.** The app has an ad hoc signature and lacks Apple Developer ID signing and notarization. macOS may block it. Some Windows tools are unavailable on Mac. Audio, screen capture, pairing and desktop behavior still need testing on physical Macs.
 
-[Download Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10/Tetravy.exe) · [Windows ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10/TETRAVY-1.0.10-Windows-x64.zip) · [SHA-256 checksums](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10/SHA256SUMS.txt)
+## Meet the desktop companion
 
-Download either the EXE or the ZIP. Both contain the same standalone app with Qwen2.5-0.5B-Instruct bundled for local chat. Verify your download below. If you chose the ZIP, extract it first. Open `Tetravy.exe` and allow time for the app to unpack into temporary storage on startup.
+Minimize the dashboard to let Tetravy walk across your desktop. Click her to park, then right-click to change gear or choose **Link to Mini**.
+
+To pair an iPhone, open Mini and compare the certificate fingerprint and pairing code on both devices. Approve only if both match. Choose what to share and review any captured text first. Pairing can resume when you reopen Tetravy. Select **Forget phone** to revoke access.
+
+## Windows walkthrough
 
 [![The Tetravy holographic assistant, local chat, session counts and city globe on Windows](https://tetravy.com/winter.webp)](https://tetravy.com/winter.webp)
 
@@ -28,7 +36,7 @@ Resource: CPU history before and after starting a local model. Caption the measu
 
 - Type `network info` to check this PC’s IP addresses and DNS settings.
 - Compare CPU history before and after you start a local model to see whether it coincides with a slowdown.
-- Voice and captions are available. Voice is off by default and online speech requires internet access.
+- Voice and captions are available. Online speech requires internet access.
 
 [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10) · [All releases](https://github.com/TETRAVY/TETRAVY/releases)
 
@@ -42,7 +50,7 @@ Resource: CPU history before and after starting a local model. Caption the measu
 - 🧠 **Cognitive** — Check what chat remembers or clear your local history.
 - ⚛️ **Quantum** — Explore a two-qubit simulation on a regular PC.
 
-## Requirements
+## Windows requirements
 
 - **Windows 11 x64** with an AVX2-capable CPU.
 - **Local chat.** Python and the model are included. No separate Ollama installation is required.
@@ -51,27 +59,27 @@ Resource: CPU history before and after starting a local model. Caption the measu
 
 ## Verifying the download
 
-In PowerShell, run the command for the file you downloaded. Compare the result with the matching SHA-256 value below.
+Open [Preview 16 SHA256SUMS.txt](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/SHA256SUMS.txt). In the folder where you saved the download, run the command for your platform.
+
+**Windows PowerShell**
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\Tetravy.exe'
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\TETRAVY-1.0.10-Windows-x64.zip'
 ```
 
-```text
-9ef920acfa6daef11047d54a7bf0e03ba710f4c5c733bb5a5105d5c95f51ca76  Tetravy.exe
-496eccb2caaedd823b8b06c5014c741ccc5603efcc07b9c3ae983555217c9600  TETRAVY-1.0.10-Windows-x64.zip
+**Mac Terminal**
+
+```sh
+shasum -a 256 "Tetravy-1.0.10-Mac-Preview-arm64.zip"
 ```
 
-Stop if the values differ. A match confirms file integrity only. If SmartScreen warns you, choose **Don’t run** if unsure.
-
-A code signature would let Windows verify who signed the app and whether it changed after signing. The 1.0.10 executable is unsigned. If you need a verified publisher, wait for a signed release. [Security notes and Windows warnings](https://tetravy.com/security)
-
-<!-- Add the confirmed reason and target release for signing here and in the FAQ. -->
+Compare the result with the entry for the same filename. Stop if they differ. A match checks file integrity only. If you’re unsure about a Windows SmartScreen warning, choose **Don’t run**. [Security notes and Windows warnings](https://tetravy.com/security)
 
 ## Privacy
 
-Need a zero-telemetry setup? Local checks work offline. Keep online features off and review what each one sends before enabling it.
+Monitoring reads a selected screen area and requires Screen Recording permission on Mac. Ava sends reply text online for speech. Right-click **Voice** to switch to your system voice.
+
+Local checks work offline. Keep online features off and review what each one sends before enabling it.
 
 - **Read locally** — Defender status, local IP addresses, DNS settings and resource use. Network checks read this PC only.
 - **Stay local** — Typed chat and optional saved history. Leave online voice off to keep replies on the PC.
@@ -114,13 +122,13 @@ I’m **Joshua Avina**. I built Tetravy for capture-the-flag challenges and bug 
 2. First name, role: “What I checked and what changed.”
 3. First name, role: “What I checked and what changed.”
 -->
-Tried the preview? [Tell us what you checked and what changed](https://github.com/TETRAVY/TETRAVY/issues/new?title=My+Tetravy+preview+experience&body=This+issue+is+public.+Leave+out+logs%2C+addresses%2C+screenshots+with+private+data+and+contact+details.%0A%0AWindows+and+Tetravy+versions%3A%0A%0AOne+sentence+in+your+own+words+%E2%80%94+what+did+you+check+and+what+changed%3F%0A%0AFirst+name+and+role+for+attribution+%28optional%29%3A%0A%0AMay+Tetravy+publish+your+sentence+with+that+name+and+role+on+GitHub+and+tetravy.com%3F+No%2C+unless+I+change+this+answer+to+Yes.). One sentence is enough. GitHub issues are public. Leave out logs and private details. We’ll ask for your permission before quoting you.
+Tried the preview? [Tell us what you checked and what changed](https://github.com/TETRAVY/TETRAVY/issues/new?title=My+Tetravy+preview+experience&body=This+issue+is+public.+Leave+out+logs%2C+addresses%2C+screenshots+with+private+data+and+contact+details.%0A%0ADevice+and+Tetravy+versions%3A%0A%0AOne+sentence+in+your+own+words+%E2%80%94+what+did+you+check+and+what+changed%3F%0A%0AFirst+name+and+role+for+attribution+%28optional%29%3A%0A%0AMay+Tetravy+publish+your+sentence+with+that+name+and+role+on+GitHub+and+tetravy.com%3F+No%2C+unless+I+change+this+answer+to+Yes.). One sentence is enough. GitHub issues are public. Leave out logs and private details. We’ll ask for your permission before quoting you.
 
 ## FAQ
 
 **Does anything leave my machine?**
 
-Local checks run on this PC. Online voice sends replies to Microsoft. Weather sends city coordinates to Open-Meteo. Advisory and news searches send queries to NVD and Google News.
+Mini receives what you choose to share when paired. Local checks run on this PC. Online voice sends replies to Microsoft. Weather sends city coordinates to Open-Meteo. Advisory and news searches send queries to NVD and Google News.
 
 **What hardware do I need?**
 
@@ -137,13 +145,13 @@ No desktop app license has been published. [Ask the developer](https://github.co
 
 **Which Windows version should I use?**
 
-Use Windows 11 x64 with AVX2 support. Only the ZIP download needs extraction.
+Use Windows 11 x64 with AVX2 support. Preview 16 runs directly from the EXE.
 
 **When will the Windows build be signed?**
 
 There’s no confirmed release date for a signed build. Check the [release notes](https://github.com/TETRAVY/TETRAVY/releases) for signing status before you download.
 
-**How do I uninstall it?**
+**How do I uninstall it on Windows?**
 
 To erase saved chat first, use `clear native memory` in the app. Close Tetravy and delete the downloaded EXE or extracted folder. Deleting that folder alone leaves separately stored chat history on your PC.
 
