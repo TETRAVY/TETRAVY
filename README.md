@@ -10,17 +10,14 @@ Both desktop downloads are free and include the local chat model. [Release notes
 | --- | --- | --- |
 | Windows 11 x64 with AVX2 | [Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.1.0/Tetravy.exe) | Unsigned standalone app. |
 | Mac with Apple silicon | [Mac ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.1.0/Tetravy-1.1.0-Mac-arm64.zip) | Extract the ZIP to find `Tetravy.app`. Intel Macs are unsupported. |
-| iPhone | [Open Tetravy Mini](https://tetravy-mini-pocket.nifty-wand-6372.chatgpt.site/) | Separate web app. Pair it with your desktop over the same home Wi-Fi. |
 
 [Verify your download](#verifying-the-download) before opening it. GitHub’s automatic source archives don’t include the app. For the earlier Windows EXE or ZIP, see [1.0.10 standalone](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10) and use that release’s checksums.
 
-**Mac compatibility.** The app has an ad hoc signature and lacks Apple Developer ID signing and notarization. macOS may block it. Some Windows tools are unavailable on Mac. Audio, screen capture, pairing and desktop behavior still need testing on physical Macs.
+**Mac compatibility.** The app has an ad hoc signature and lacks Apple Developer ID signing and notarization. macOS may block it. Some Windows tools are unavailable on Mac. Audio, screen capture and desktop behavior still need testing on physical Macs.
 
 ## Meet the desktop companion
 
-Minimize the dashboard to let Tetravy walk across your desktop. Click her to park, then right-click to change gear or choose **Link to Mini**.
-
-To pair an iPhone, open Mini and compare the certificate fingerprint and pairing code on both devices. Approve only if both match. Choose what to share and review any captured text first. Pairing can resume when you reopen Tetravy. Select **Forget phone** to revoke access.
+Minimize the dashboard to let Tetravy walk across your desktop. Click her to park, then right-click to change gear.
 
 ## Windows walkthrough
 
@@ -128,7 +125,7 @@ Tried Tetravy? [Tell us what you checked and what changed](https://github.com/TE
 
 **Does anything leave my machine?**
 
-Mini receives what you choose to share when paired. Local checks run on this PC. Online voice sends replies to Microsoft. Weather sends city coordinates to Open-Meteo. Advisory and news searches send queries to NVD and Google News.
+If you previously paired a device, select **Forget phone** to revoke its access. Local checks run on this PC. Online voice sends replies to Microsoft. Weather sends city coordinates to Open-Meteo. Advisory and news searches send queries to NVD and Google News.
 
 **What hardware do I need?**
 
