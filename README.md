@@ -2,14 +2,14 @@
 
 Tetravy is a personal cybersecurity assistant with local chat and a desktop companion. On Windows, ask “What’s my DNS?”, check Defender status or watch CPU and memory use while a model runs.
 
-## Download Tetravy Desktop 1.0.10 (Build 16)
+## Download Tetravy Desktop 1.1.0
 
-Both desktop downloads include the local chat model. Both are free. [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10-preview.16) · [Pricing and license status](https://tetravy.com/pricing)
+Both desktop downloads are free and include the local chat model. [Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.1.0) · [Pricing and license status](https://tetravy.com/pricing)
 
 | Platform | Download | Before you start |
 | --- | --- | --- |
-| Windows 11 x64 with AVX2 | [Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/Tetravy.exe) | Unsigned standalone app. The version inside the app may still show build 15. |
-| Mac with Apple silicon | [Mac ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/Tetravy-1.0.10-Mac-Preview-arm64.zip) | Extract the ZIP to find `Tetravy.app`. Intel Macs are unsupported. |
+| Windows 11 x64 with AVX2 | [Tetravy.exe](https://github.com/TETRAVY/TETRAVY/releases/download/1.1.0/Tetravy.exe) | Unsigned standalone app. |
+| Mac with Apple silicon | [Mac ZIP](https://github.com/TETRAVY/TETRAVY/releases/download/1.1.0/Tetravy-1.1.0-Mac-arm64.zip) | Extract the ZIP to find `Tetravy.app`. Intel Macs are unsupported. |
 | iPhone | [Open Tetravy Mini](https://tetravy-mini-pocket.nifty-wand-6372.chatgpt.site/) | Separate web app. Pair it with your desktop over the same home Wi-Fi. |
 
 [Verify your download](#verifying-the-download) before opening it. GitHub’s automatic source archives don’t include the app. For the earlier Windows EXE or ZIP, see [1.0.10 standalone](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10) and use that release’s checksums.
@@ -38,7 +38,7 @@ Resource: CPU history before and after starting a local model. Caption the measu
 - Compare CPU history before and after you start a local model to see whether it coincides with a slowdown.
 - Voice and captions are available. Online speech requires internet access.
 
-[Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.0.10-preview.16) · [All releases](https://github.com/TETRAVY/TETRAVY/releases)
+[Release notes](https://github.com/TETRAVY/TETRAVY/releases/tag/1.1.0) · [All releases](https://github.com/TETRAVY/TETRAVY/releases)
 
 ## 🧠 Core Architecture
 
@@ -59,7 +59,7 @@ Resource: CPU history before and after starting a local model. Caption the measu
 
 ## Verifying the download
 
-Open [Build 16 SHA256SUMS.txt](https://github.com/TETRAVY/TETRAVY/releases/download/1.0.10-preview.16/SHA256SUMS.txt). In the folder where you saved the download, run the command for your platform.
+Open [1.1.0 SHA256SUMS.txt](https://github.com/TETRAVY/TETRAVY/releases/download/1.1.0/SHA256SUMS.txt). In the folder where you saved the download, run the command for your platform.
 
 **Windows PowerShell**
 
@@ -70,7 +70,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\Tetravy.exe'
 **Mac Terminal**
 
 ```sh
-shasum -a 256 "Tetravy-1.0.10-Mac-Preview-arm64.zip"
+shasum -a 256 "Tetravy-1.1.0-Mac-arm64.zip"
 ```
 
 Compare the result with the entry for the same filename. Stop if they differ. A match checks file integrity only. If you’re unsure about a Windows SmartScreen warning, choose **Don’t run**. [Security notes and Windows warnings](https://tetravy.com/security)
@@ -91,7 +91,7 @@ Worried about an infostealer? Scan the file with Windows Security. Tetravy check
 
 | Windows software | Price |
 | --- | --- |
-| Tetravy 1.0.10, all included features | $0 |
+| Tetravy 1.1.0, all included features | $0 |
 | [CyberAssistant.AI monthly plan](https://www.cyberassistant.ai/pricing/) | £4/month |
 
 [Compare CyberAssistant.AI](https://tetravy.com/vs/cyberassistant)
@@ -145,7 +145,7 @@ No desktop app license has been published. [Ask the developer](https://github.co
 
 **Which Windows version should I use?**
 
-Use Windows 11 x64 with AVX2 support. Build 16 runs directly from the EXE.
+Use Windows 11 x64 with AVX2 support. Tetravy 1.1.0 runs directly from the EXE.
 
 **When will the Windows build be signed?**
 
